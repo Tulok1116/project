@@ -20,7 +20,7 @@ project_outline: "[[00-project/01-project-outline]]"
 <!-- @slide Probléma -->
 
 ## Probléma
-
+<!--@scale 70%-->
 - **A kereskedelmi fizikai motorok bonyolultsága:** A modern játékmotorok (pl. PhysX, Box2D) beépített alrendszerei hatalmas funkcionalitást biztosítanak, de egyúttal "fekete dobozként" működnek, elrejtve a háttérben zajló matematikai és numerikus folyamatokat.
 - **A szimulációs ciklus megértésének hiánya:** A numerikus integráció, a térbeli előszűrés (*broad phase*), a pontos ütközésvizsgálat (*narrow phase*), valamint az ütközési válasz (*collision response*) összefüggő láncolatának önálló megvalósítása komoly mérnöki és matematikai kihívást jelent.
 - **Numerikus instabilitás és hibák:** Nem megfelelő integrátor vagy túl nagy időlépés ($\Delta t$) esetén a szimulációkban numerikus drift lép fel, ami az energia nem-megmaradásához és a testek "szétrobbanásához" vezethet.
@@ -31,7 +31,7 @@ project_outline: "[[00-project/01-project-outline]]"
 <!-- @slide Célfelhasználók -->
 
 ## Célfelhasználók
-
+<!--@scale 70%-->
 - **Játékfejlesztők és Motorfejlesztők:** Akik meg akarják érteni a 2D merevtest-fizika belső felépítését, és saját, optimalizált fizikai magot (*physics core*) kívánnak integrálni egyedi rendszereikbe.
 - **Szimulációs Mérnökök és Kutatók:** Akik ellenőrzött, determinisztikus tesztkörnyezetet keresnek numerikus módszerek, integrátorok (pl. Euler vs. Verlet) és ütközésdetektálási algoritmusok vizsgálatára.
 - **Informatikus Hallgatók és Oktatók:** Akik a BSc-szintű fizika, numerikus matematika és szoftverarchitektúra gyakorlati megvalósítását és validációját elemzik.
@@ -41,7 +41,7 @@ project_outline: "[[00-project/01-project-outline]]"
 <!-- @slide Tervezett hatókör -->
 
 ## Tervezett hatókör
-
+<!--@scale 70%-->
 - **Benne van a hatókörben:**
   - **Numerikus Integráció:** Külső erők és sebességek kezelése (pl. Semi-Implicit Euler / Verlet integrátorok).
   - **Ütközésdetektáló Pipeline:** Az előszűrés (*broad phase*) és a pontos geometriai metszetvizsgálat (*narrow phase*, pl. SAT – Separating Axis Theorem konvex poligonokhoz és körökhöz) szétválasztása.
@@ -52,7 +52,7 @@ project_outline: "[[00-project/01-project-outline]]"
 
 <!-- @slide Tervezett hatókör -->
 ## Tervezett hatókör
-
+<!--@scale 70%-->
 - **Nincs benne a hatókörben:**
   - Kereskedelmi fizikai motorok teljes körű, ipari funkcionalitásának lemásolása.
   - Komplex, teljes értékű 3D fizikai szimulációk.
@@ -63,7 +63,7 @@ project_outline: "[[00-project/01-project-outline]]"
 <!-- @slide Kezdeti felhasználói utak -->
 
 ## Kezdeti felhasználói utak
-
+<!--@scale 70%-->
 1. **Tesztjelenet Létrehozása és Konfigurálása:**
    - A fejlesztő/felhasználó kiválaszt vagy létrehoz egy ellenőrzött tesztjelenetet (pl. egymásra halmozott dobozok, lejtőn guruló körök, kényszerrel rögzített ingák).
    - Beállítja a szimulációs paramétereket (gravitáció, időlépés $\Delta t$, restitúciós együtthatók).
@@ -79,7 +79,7 @@ project_outline: "[[00-project/01-project-outline]]"
 <!-- @slide Következő lépések -->
 
 ## Következő lépések
-
+<!--@scale 70%-->
 - **Matematikai és Architekturális Alapok Véglegesítése:** A vektor, mátrix osztályok, valamint a merevtest (*Rigid Body*) struktúra megtervezése a választott programozási nyelven.
 - **Integrátor és Broad Phase Implementáció:** A numerikus integrációs ciklus és a kezdeti térbeli előszűrési algoritmus elkészítése.
 - **Geometriai Ütközésvizsgálat (SAT) Fejlesztése:** A körök, AABB-k és konvex sokszögek metszetvizsgálatának, valamint a kontaktus-halmaz (*manifold*) generálásának programozása.
